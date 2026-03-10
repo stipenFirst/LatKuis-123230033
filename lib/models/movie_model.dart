@@ -178,3 +178,7 @@ List<MovieModel> movieList = [
     movieUrl: "https://en.wikipedia.org/wiki/Fight_Club",
   ),
 ];
+
+class SavedMovieModel {
+  static List<MovieModel> savedMovies = [];
+}
