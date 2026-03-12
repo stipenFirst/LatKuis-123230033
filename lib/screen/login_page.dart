@@ -18,7 +18,7 @@ class _LoginPageState extends State<LoginPage> {
     String user = _userC.text;
     String pass = _passC.text;
 
-    if(user == "fadli" && pass == "049") {
+    if(user == "123230033" && pass == "033") {
       setState(() {
         isLogin = true;
       });
